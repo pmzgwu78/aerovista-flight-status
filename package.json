@@ -1,0 +1,12 @@
+{
+  "name": "aerovista-flight-status",
+  "version": "1.0.0",
+  "description": "AeroVista flight status web app hosted on Azure App Service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
